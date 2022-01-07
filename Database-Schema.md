@@ -22,7 +22,7 @@ One to Many with Checkin.storeId
 
 One to Many with Checkin.drinkId
 
-One to One with FlavorJoin.drinkId
+Many to Many with FlavorJoin.drinkId
 
 
 ### Primary Key Flavors.id
