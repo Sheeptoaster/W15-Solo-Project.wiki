@@ -16,7 +16,7 @@ One to Many with Checkin.userId
 
 One to Many with Drinks.storeId
 
-One to One with Checkin.storeId
+One to Many with Checkin.storeId
 
 ### Primary Key Drinks.id
 
