@@ -5,7 +5,7 @@
 
 ### Primary Key User.id
 
-One to One with Stores.ownerId
+One to Many with Stores.ownerId
 
 One to Many with Drinks.userId
 
