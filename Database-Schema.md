@@ -1,2 +1,2 @@
-## Database Schema
+## Schema Overview
 ### ![Solo-DB-Schema](https://user-images.githubusercontent.com/85136034/148592427-e174f004-2ed8-41d6-ba6a-0a0da86715fd.png)
